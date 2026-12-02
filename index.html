@@ -10,13 +10,13 @@
 
   <meta name="theme-color" content="#405743">
 
-  <title>Sameena Sultana &amp; Mohammed Faisal Hussain | Nikah Invitation</title>
-
-  <!-- Social / WhatsApp preview -->
+  <title>
+    Sameena Sulthana &amp; Mohammad Faisal Hussain Kagzi | Nikah Invitation
+  </title>
 
   <meta
     name="description"
-    content="Together in Faith, Forever in Love. Nikah invitation of Sameena Sultana and Mohammed Faisal Hussain on 24 December 2026."
+    content="Together in Faith, Forever in Love. Nikah invitation of Sameena Sulthana and Mohammad Faisal Hussain Kagzi on 24 December 2026."
   >
 
   <link
@@ -24,11 +24,13 @@
     href="https://ajjuparvez.github.io/wedding-invitation/"
   >
 
+  <!-- WhatsApp / Facebook preview -->
+
   <meta property="og:type" content="website">
 
   <meta
     property="og:title"
-    content="Sameena Sultana &amp; Mohammed Faisal Hussain"
+    content="Sameena Sulthana &amp; Mohammad Faisal Hussain Kagzi"
   >
 
   <meta
@@ -57,14 +59,16 @@
 
   <meta
     property="og:image:alt"
-    content="Nikah invitation of Sameena Sultana and Mohammed Faisal Hussain"
+    content="Nikah invitation of Sameena Sulthana and Mohammad Faisal Hussain Kagzi"
   >
+
+  <!-- Twitter / X preview -->
 
   <meta name="twitter:card" content="summary_large_image">
 
   <meta
     name="twitter:title"
-    content="Sameena Sultana &amp; Mohammed Faisal Hussain"
+    content="Sameena Sulthana &amp; Mohammad Faisal Hussain Kagzi"
   >
 
   <meta
@@ -106,18 +110,14 @@
       min-height: 100svh;
       margin: 0 auto;
       overflow-x: hidden;
-
       background: var(--ivory);
       color: var(--forest);
-
       font-family:
         Baskerville,
         "Iowan Old Style",
         Georgia,
         serif;
-
-      box-shadow:
-        0 0 45px rgba(0, 0, 0, 0.3);
+      box-shadow: 0 0 45px rgba(0, 0, 0, 0.3);
     }
 
     body.locked {
@@ -139,101 +139,64 @@
 
     .screen {
       position: relative;
-
       width: 100%;
       min-height: 100vh;
       min-height: 100svh;
-
       overflow: hidden;
-
       scroll-snap-align: start;
       scroll-snap-stop: always;
     }
 
     .small-label {
       color: var(--gold-light);
-
-      font-family:
-        "Segoe UI",
-        Arial,
-        sans-serif;
-
+      font-family: "Segoe UI", Arial, sans-serif;
       font-size: 8px;
       font-weight: 600;
       letter-spacing: 3px;
-
       text-transform: uppercase;
     }
 
-    /* =====================================
-       AUDIO CONTROL
-    ====================================== */
+    /* Audio control */
 
     .audio-control {
       position: fixed;
-
       right: 14px;
-      bottom:
-        max(
-          16px,
-          calc(var(--safe-bottom) + 10px)
-        );
-
+      bottom: max(16px, calc(var(--safe-bottom) + 10px));
       z-index: 900;
-
       display: none;
       align-items: center;
       justify-content: center;
-
       width: 42px;
       height: 42px;
-
       cursor: pointer;
-
-      border:
-        1px solid
-        rgba(238, 210, 135, 0.78);
-
+      border: 1px solid rgba(238, 210, 135, 0.78);
       border-radius: 50%;
-
       background:
         linear-gradient(
           145deg,
           rgba(72, 81, 64, 0.94),
           rgba(39, 54, 42, 0.96)
         );
-
       color: #f5dda0;
       font-size: 17px;
-
-      box-shadow:
-        0 8px 22px
-        rgba(10, 15, 11, 0.3);
+      box-shadow: 0 8px 22px rgba(10, 15, 11, 0.3);
     }
 
     .audio-control.visible {
       display: flex;
     }
 
-    /* =====================================
-       SCREEN 1
-    ====================================== */
+    /* Opening screen */
 
     #openingScreen {
       position: fixed;
       inset: 0;
-
       z-index: 1000;
-
       width: min(100%, 430px);
-
       height: 100vh;
       height: 100svh;
-
       margin: 0 auto;
-
       overflow: hidden;
-
       background:
         radial-gradient(
           circle at 50% 12%,
@@ -246,7 +209,6 @@
           #53684f 48%,
           #304733
         );
-
       transition:
         opacity 0.75s ease,
         visibility 0.75s ease;
@@ -260,127 +222,78 @@
 
     .opening-frame {
       position: absolute;
-
       inset:
         max(12px, var(--safe-top))
         13px
         max(12px, var(--safe-bottom));
-
-      border:
-        1px solid
-        rgba(232, 207, 142, 0.58);
-
+      border: 1px solid rgba(232, 207, 142, 0.58);
       border-radius: 27px;
-
       pointer-events: none;
     }
 
     .opening-title {
       position: absolute;
-
-      top:
-        max(
-          7%,
-          calc(var(--safe-top) + 22px)
-        );
-
+      top: max(7%, calc(var(--safe-top) + 22px));
       left: 20px;
       right: 20px;
-
       z-index: 10;
-
       text-align: center;
-
       transition:
         opacity 0.45s ease,
         transform 0.45s ease;
     }
 
-    .opening-active
-    .opening-title {
+    .opening-active .opening-title {
       opacity: 0;
-
-      transform:
-        translateY(-14px);
+      transform: translateY(-14px);
     }
 
     .opening-arabic {
       color: var(--gold-light);
-
-      font-size:
-        clamp(21px, 6.4vw, 26px);
-
+      font-size: clamp(21px, 6.4vw, 26px);
       line-height: 1.65;
     }
 
     .opening-subtitle {
       color: #e0d8c2;
-
-      font:
-        7px
-        "Segoe UI",
-        Arial,
-        sans-serif;
-
+      font: 7px "Segoe UI", Arial, sans-serif;
       letter-spacing: 3px;
-
       text-transform: uppercase;
     }
 
     .envelope-stage {
       position: absolute;
       inset: 0;
-
       display: flex;
       align-items: center;
       justify-content: center;
-
       padding:
         calc(105px + var(--safe-top))
         24px
         calc(80px + var(--safe-bottom));
-
       perspective: 1200px;
     }
 
     .envelope-box {
       position: relative;
-
-      width:
-        min(350px, 86vw);
-
-      aspect-ratio:
-        350 / 270;
-
+      width: min(350px, 86vw);
+      aspect-ratio: 350 / 270;
       filter:
         drop-shadow(
-          0 22px 28px
-          rgba(17, 27, 18, 0.38)
+          0 22px 28px rgba(17, 27, 18, 0.38)
         );
-
-      transition:
-        transform
-        0.8s
-        ease
-        1.15s;
+      transition: transform 0.8s ease 1.15s;
     }
 
-    .opening-active
-    .envelope-box {
-      transform:
-        scale(1.05);
+    .opening-active .envelope-box {
+      transform: scale(1.05);
     }
 
     .envelope-back {
       position: absolute;
       inset: 0;
-
-      border:
-        1px solid
-        rgba(229, 204, 136, 0.62);
-
+      border: 1px solid rgba(229, 204, 136, 0.62);
       border-radius: 9px;
-
       background:
         radial-gradient(
           circle,
@@ -396,36 +309,22 @@
 
     .envelope-interior {
       position: absolute;
-
       left: 3%;
       right: 3%;
       top: 3%;
-
       height: 69%;
-
-      border-radius:
-        8px 8px 45% 45%;
-
-      background:
-        linear-gradient(
-          #253c2b,
-          #4c654d
-        );
+      border-radius: 8px 8px 45% 45%;
+      background: linear-gradient(#253c2b, #4c654d);
     }
 
     .envelope-glow {
       position: absolute;
-
       left: 8%;
       right: 8%;
       top: 15%;
-
       height: 70%;
-
       opacity: 0;
-
       border-radius: 50%;
-
       background:
         radial-gradient(
           ellipse,
@@ -433,197 +332,101 @@
           rgba(242,207,117,0.62) 35%,
           transparent 75%
         );
-
-      transform:
-        scale(0.35);
-
+      transform: scale(0.35);
       transition:
         opacity 0.8s ease 0.42s,
         transform 1s ease 0.4s;
     }
 
-    .opening-active
-    .envelope-glow {
+    .opening-active .envelope-glow {
       opacity: 1;
-
-      transform:
-        scale(1.45);
+      transform: scale(1.45);
     }
 
     .envelope-flap {
       position: absolute;
-
       left: 0;
       top: 0;
-
       z-index: 8;
-
       width: 100%;
       height: 56%;
-
-      transform-origin:
-        top center;
-
-      transform-style:
-        preserve-3d;
-
+      transform-origin: top center;
+      transform-style: preserve-3d;
       transition:
-        transform
-        1.1s
-        cubic-bezier(0.62, 0, 0.22, 1);
+        transform 1.1s cubic-bezier(0.62, 0, 0.22, 1);
     }
 
     .flap-front,
     .flap-back {
       position: absolute;
       inset: 0;
-
-      clip-path:
-        polygon(
-          0 0,
-          100% 0,
-          50% 100%
-        );
-
-      backface-visibility:
-        hidden;
+      clip-path: polygon(0 0, 100% 0, 50% 100%);
+      backface-visibility: hidden;
     }
 
     .flap-front {
-      background:
-        linear-gradient(
-          145deg,
-          #84967b,
-          #536a55
-        );
+      background: linear-gradient(145deg, #84967b, #536a55);
     }
 
     .flap-back {
-      background:
-        linear-gradient(
-          #d5bd85,
-          #81632e
-        );
-
-      transform:
-        rotateX(180deg);
+      background: linear-gradient(#d5bd85, #81632e);
+      transform: rotateX(180deg);
     }
 
-    .opening-active
-    .envelope-flap {
+    .opening-active .envelope-flap {
       z-index: 2;
-
-      transform:
-        rotateX(180deg);
+      transform: rotateX(180deg);
     }
 
     .envelope-front {
       position: absolute;
       inset: 0;
-
       z-index: 6;
-
       overflow: hidden;
-
       pointer-events: none;
     }
 
     .front-left {
       position: absolute;
-
       left: 0;
       bottom: 0;
-
       width: 50%;
       height: 100%;
-
-      clip-path:
-        polygon(
-          0 0,
-          100% 50%,
-          0 100%
-        );
-
-      background:
-        #617861;
+      clip-path: polygon(0 0, 100% 50%, 0 100%);
+      background: #617861;
     }
 
     .front-right {
       position: absolute;
-
       right: 0;
       bottom: 0;
-
       width: 50%;
       height: 100%;
-
-      clip-path:
-        polygon(
-          100% 0,
-          0 50%,
-          100% 100%
-        );
-
-      background:
-        #576f59;
+      clip-path: polygon(100% 0, 0 50%, 100% 100%);
+      background: #576f59;
     }
 
     .front-bottom {
       position: absolute;
-
       left: 0;
       right: 0;
       bottom: 0;
-
       height: 54%;
-
-      clip-path:
-        polygon(
-          0 100%,
-          50% 0,
-          100% 100%
-        );
-
-      background:
-        #73866e;
+      clip-path: polygon(0 100%, 50% 0, 100% 100%);
+      background: #73866e;
     }
 
     .wax-seal {
       position: absolute;
-
       left: 50%;
       top: 52%;
-
       z-index: 15;
-
-      width:
-        clamp(
-          72px,
-          21vw,
-          88px
-        );
-
-      height:
-        clamp(
-          72px,
-          21vw,
-          88px
-        );
-
-      transform:
-        translate(
-          -50%,
-          -50%
-        );
-
+      width: clamp(72px, 21vw, 88px);
+      height: clamp(72px, 21vw, 88px);
+      transform: translate(-50%, -50%);
       cursor: pointer;
-
-      border:
-        4px double
-        #f4dda1;
-
+      border: 4px double #f4dda1;
       border-radius: 50%;
-
       background:
         radial-gradient(
           circle at 32% 27%,
@@ -631,55 +434,31 @@
           #bb8732 48%,
           #6f4a16
         );
-
       color: #fff1c4;
-
       box-shadow:
-        0 8px 19px
-        rgba(33,21,3,0.48),
-        inset
-        0 0 0 5px
-        rgba(103,65,14,0.25);
-
+        0 8px 19px rgba(33,21,3,0.48),
+        inset 0 0 0 5px rgba(103,65,14,0.25);
       font:
-        italic
-        clamp(
-          14px,
-          4vw,
-          17px
-        )
+        italic clamp(14px, 4vw, 17px)
         Georgia,
         serif;
-
       line-height: 1.05;
-
       transition:
         opacity 0.38s ease,
         transform 0.38s ease;
     }
 
-    .opening-active
-    .wax-seal {
+    .opening-active .wax-seal {
       opacity: 0;
-
-      transform:
-        translate(
-          -50%,
-          -50%
-        )
-        scale(0.4);
-
+      transform: translate(-50%, -50%) scale(0.4);
       pointer-events: none;
     }
 
     .opening-flash {
       position: absolute;
       inset: 0;
-
       z-index: 20;
-
       opacity: 0;
-
       background:
         radial-gradient(
           circle,
@@ -687,41 +466,25 @@
           rgba(255,224,145,0.65) 26%,
           transparent 70%
         );
-
-      transform:
-        scale(0.5);
-
+      transform: scale(0.5);
       transition:
         opacity 0.7s ease 0.8s,
         transform 0.9s ease 0.8s;
-
       pointer-events: none;
     }
 
-    .opening-active
-    .opening-flash {
+    .opening-active .opening-flash {
       opacity: 1;
-
-      transform:
-        scale(1.7);
+      transform: scale(1.7);
     }
 
     .you-are-invited {
       position: absolute;
-
       left: 0;
       right: 0;
-
-      bottom:
-        max(
-          7%,
-          calc(var(--safe-bottom) + 20px)
-        );
-
+      bottom: max(7%, calc(var(--safe-bottom) + 20px));
       z-index: 42;
-
       color: #e5ca82;
-
       text-align: center;
     }
 
@@ -730,35 +493,22 @@
     }
 
     .invited-text {
-      font:
-        8px
-        "Segoe UI",
-        Arial,
-        sans-serif;
-
+      font: 8px "Segoe UI", Arial, sans-serif;
       letter-spacing: 3px;
-
-      text-transform:
-        uppercase;
+      text-transform: uppercase;
     }
 
-    /* =====================================
-       SCREEN 2
-    ====================================== */
+    /* Couple screen */
 
     #coupleScreen {
       display: flex;
-
       align-items: center;
       justify-content: center;
-
       padding:
         max(10px, var(--safe-top))
         14px
         max(10px, var(--safe-bottom));
-
       text-align: center;
-
       background:
         #f5f0e5
         url("Screen-2.jpg")
@@ -768,567 +518,262 @@
 
     .couple-content {
       position: relative;
-
       z-index: 2;
-
       width: 100%;
       max-width: 390px;
-
       opacity: 0;
-
-      transform:
-        translateY(20px);
+      transform: translateY(20px);
     }
 
-    body.reveal-couple
-    .couple-content {
-      animation:
-        revealInvitation
-        1.2s
-        ease
-        forwards;
+    body.reveal-couple .couple-content {
+      animation: revealInvitation 1.2s ease forwards;
     }
 
     @keyframes revealInvitation {
       to {
         opacity: 1;
-
         transform: none;
       }
     }
 
     .bismillah {
-      color:
-        #926d28;
-
+      color: #926d28;
       font-family:
         "Geeza Pro",
         "Traditional Arabic",
         serif;
-
-      font-size:
-        clamp(
-          21px,
-          6.3vw,
-          28px
-        );
-
+      font-size: clamp(21px, 6.3vw, 28px);
       line-height: 1.45;
     }
 
     .screen2-ornament {
       color: #ad8435;
-
       font-size: 16px;
-
-      margin:
-        1px 0 3px;
+      margin: 1px 0 3px;
     }
 
     .faith-heading {
-      color:
-        #654f34;
-
+      color: #654f34;
       font:
-        600
-        clamp(
-          7px,
-          2.1vw,
-          9px
-        )
+        600 clamp(7px, 2.1vw, 9px)
         "Segoe UI",
         Arial,
         sans-serif;
-
-      letter-spacing:
-        2.4px;
-
+      letter-spacing: 2.4px;
       line-height: 1.45;
-
-      text-transform:
-        uppercase;
+      text-transform: uppercase;
     }
 
     .heart-divider {
       display: flex;
-
       align-items: center;
       justify-content: center;
-
       width: 118px;
-
-      margin:
-        3px auto;
-
-      color:
-        #a7833e;
-
-      font-size:
-        8px;
+      margin: 3px auto;
+      color: #a7833e;
+      font-size: 8px;
     }
 
     .heart-divider::before,
     .heart-divider::after {
       content: "";
-
       flex: 1;
-
       height: 1px;
-
-      margin:
-        0 8px;
-
-      background:
-        linear-gradient(
-          90deg,
-          transparent,
-          #b58d43
-        );
+      margin: 0 8px;
+      background: linear-gradient(90deg, transparent, #b58d43);
     }
 
     .heart-divider::after {
-      transform:
-        rotate(180deg);
+      transform: rotate(180deg);
     }
 
     .blessing-copy {
-      max-width:
-        300px;
-
-      margin:
-        3px auto
-        4px;
-
-      color:
-        #5d5548;
-
-      font-size:
-        clamp(
-          10px,
-          2.7vw,
-          12px
-        );
-
-      font-style:
-        italic;
-
-      line-height:
-        1.3;
+      max-width: 300px;
+      margin: 3px auto 4px;
+      color: #5d5548;
+      font-size: clamp(10px, 2.7vw, 12px);
+      font-style: italic;
+      line-height: 1.3;
     }
 
     .couple-name {
-      max-width:
-        385px;
-
-      margin:
-        4px auto 0;
-
-      color:
-        #393128;
-
+      max-width: 385px;
+      margin: 4px auto 0;
+      color: #393128;
       font-family:
         "Snell Roundhand",
         "Apple Chancery",
         "Segoe Script",
         "Brush Script MT",
         cursive;
-
-      font-size:
-        clamp(
-          38px,
-          10.2vw,
-          49px
-        );
-
-      font-weight:
-        400;
-
-      line-height:
-        0.98;
-
-      text-wrap:
-        balance;
-
-      text-shadow:
-        0 1px 1px #fff;
+      font-size: clamp(38px, 10.2vw, 49px);
+      font-weight: 400;
+      line-height: 0.98;
+      text-wrap: balance;
+      text-shadow: 0 1px 1px #fff;
     }
 
     .couple-name.long {
-      font-size:
-        clamp(
-          32px,
-          8.7vw,
-          42px
-        );
-
-      line-height:
-        1;
+      font-size: clamp(28px, 7.8vw, 38px);
+      line-height: 1;
     }
 
     .parent-role {
-      margin-top:
-        2px;
-
-      color:
-        #927842;
-
-      font-family:
-        "Segoe Script",
-        cursive;
-
-      font-size:
-        clamp(
-          9px,
-          2.6vw,
-          11px
-        );
+      margin-top: 2px;
+      color: #927842;
+      font-family: "Segoe Script", cursive;
+      font-size: clamp(9px, 2.6vw, 11px);
     }
 
     .parent-name {
-      margin-top:
-        1px;
-
-      color:
-        #625746;
-
+      margin-top: 1px;
+      color: #625746;
       font:
-        clamp(
-          7px,
-          2vw,
-          9px
-        )
+        clamp(7px, 2vw, 9px)
         "Segoe UI",
         Arial,
         sans-serif;
-
-      letter-spacing:
-        0.6px;
+      letter-spacing: 0.6px;
     }
 
     .ampersand {
       display: flex;
-
-      align-items:
-        center;
-
-      justify-content:
-        center;
-
-      width:
-        110px;
-
-      margin:
-        3px auto 1px;
-
-      color:
-        #ae8436;
-
-      font-family:
-        "Segoe Script",
-        cursive;
-
-      font-size:
-        25px;
+      align-items: center;
+      justify-content: center;
+      width: 110px;
+      margin: 3px auto 1px;
+      color: #ae8436;
+      font-family: "Segoe Script", cursive;
+      font-size: 25px;
     }
 
     .ampersand::before,
     .ampersand::after {
       content: "";
-
       flex: 1;
-
-      height:
-        1px;
-
-      margin:
-        0 8px;
-
-      background:
-        linear-gradient(
-          90deg,
-          transparent,
-          #b99145
-        );
+      height: 1px;
+      margin: 0 8px;
+      background: linear-gradient(90deg, transparent, #b99145);
     }
 
     .ampersand::after {
-      transform:
-        rotate(180deg);
+      transform: rotate(180deg);
     }
 
     .tagline {
-      margin-top:
-        5px;
-
-      color:
-        #8f7137;
-
+      margin-top: 5px;
+      color: #8f7137;
       font:
-        600
-        clamp(
-          5px,
-          1.55vw,
-          6.5px
-        )
+        600 clamp(5px, 1.55vw, 6.5px)
         "Segoe UI",
         Arial,
         sans-serif;
-
-      letter-spacing:
-        1.35px;
-
-      line-height:
-        1.45;
-
-      text-transform:
-        uppercase;
+      letter-spacing: 1.35px;
+      line-height: 1.45;
+      text-transform: uppercase;
     }
 
     .tagline span {
-      margin:
-        0 4px;
-
-      color:
-        #b48635;
+      margin: 0 4px;
+      color: #b48635;
     }
 
-    /* =====================================
-       ENHANCED CONTINUE BUTTON
-    ====================================== */
+    /* Navigation buttons */
 
-    .continue-cue {
+    .continue-cue,
+    .venue-scroll-button {
       position: relative;
-
       display: flex;
       flex-direction: column;
-
-      align-items:
-        center;
-
-      justify-content:
-        center;
-
-      min-width:
-        215px;
-
-      margin:
-        9px auto 0;
-
-      padding:
-        8px 18px 5px;
-
+      align-items: center;
+      justify-content: center;
+      min-width: 215px;
+      margin: 9px auto 0;
+      padding: 8px 18px 5px;
       cursor: pointer;
-
-      border:
-        1px solid
-        rgba(
-          174,
-          129,
-          53,
-          0.68
-        );
-
-      border-radius:
-        28px;
-
-      background:
-        rgba(
-          255,
-          250,
-          239,
-          0.9
-        );
-
-      color:
-        #77551e;
-
+      border: 1px solid rgba(174, 129, 53, 0.68);
+      border-radius: 28px;
+      background: rgba(255, 250, 239, 0.9);
+      color: #77551e;
       box-shadow:
-        0 5px 18px
-        rgba(110,84,36,0.13),
-        inset
-        0 0 0 1px
-        rgba(255,255,255,0.65);
-
-      backdrop-filter:
-        blur(4px);
-
-      -webkit-backdrop-filter:
-        blur(4px);
-
-      animation:
-        continuePulse
-        2.2s
-        ease-in-out
-        infinite;
-    }
-
-    .continue-cue::before {
-      content: "";
-
-      position: absolute;
-
-      inset: -4px;
-
-      border:
-        1px solid
-        rgba(
-          190,
-          148,
-          72,
-          0.18
-        );
-
-      border-radius:
-        32px;
-
-      pointer-events:
-        none;
-    }
-
-    .continue-text {
+        0 5px 18px rgba(110,84,36,0.13),
+        inset 0 0 0 1px rgba(255,255,255,0.65);
       font:
-        700
-        clamp(
-          6px,
-          1.9vw,
-          8px
-        )
+        700 clamp(6px, 1.9vw, 8px)
         "Segoe UI",
         Arial,
         sans-serif;
-
-      letter-spacing:
-        1.8px;
-
-      text-transform:
-        uppercase;
-
-      white-space:
-        nowrap;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      animation: continuePulse 2.2s ease-in-out infinite;
     }
 
-    .continue-arrows {
+    .continue-arrows,
+    .venue-scroll-arrows {
       display: flex;
       flex-direction: column;
-
-      align-items:
-        center;
-
-      height:
-        21px;
-
-      margin-top:
-        2px;
-
-      color:
-        #ad7e2e;
+      align-items: center;
+      height: 21px;
+      margin-top: 2px;
+      color: #ad7e2e;
     }
 
-    .continue-arrows span {
+    .continue-arrows span,
+    .venue-scroll-arrows span {
       display: block;
-
-      height:
-        10px;
-
-      font-size:
-        20px;
-
-      line-height:
-        10px;
-
-      animation:
-        continueArrow
-        1.3s
-        ease-in-out
-        infinite;
+      height: 10px;
+      font-size: 20px;
+      line-height: 10px;
+      animation: continueArrow 1.3s ease-in-out infinite;
     }
 
-    .continue-arrows
-    span:nth-child(2) {
-      animation-delay:
-        0.16s;
+    .continue-arrows span:nth-child(2),
+    .venue-scroll-arrows span:nth-child(2) {
+      animation-delay: 0.16s;
     }
 
     @keyframes continueArrow {
       0% {
-        opacity:
-          0.25;
-
-        transform:
-          translateY(-2px);
+        opacity: 0.25;
+        transform: translateY(-2px);
       }
 
       50% {
-        opacity:
-          1;
-
-        transform:
-          translateY(4px);
+        opacity: 1;
+        transform: translateY(4px);
       }
 
       100% {
-        opacity:
-          0.25;
-
-        transform:
-          translateY(7px);
+        opacity: 0.25;
+        transform: translateY(7px);
       }
     }
 
     @keyframes continuePulse {
       0%,
       100% {
-        transform:
-          translateY(0);
-
-        box-shadow:
-          0 5px 18px
-          rgba(110,84,36,0.1),
-          inset
-          0 0 0 1px
-          rgba(255,255,255,0.55);
+        transform: translateY(0);
       }
 
       50% {
-        transform:
-          translateY(2px);
-
+        transform: translateY(2px);
         box-shadow:
-          0 8px 24px
-          rgba(183,137,53,0.28),
-          inset
-          0 0 0 1px
-          rgba(255,255,255,0.72);
+          0 8px 24px rgba(183,137,53,0.28);
       }
     }
 
-    .continue-cue:active {
-      transform:
-        scale(0.97);
-    }
-
-    /* =====================================
-       SCREENS 3 + 4
-    ====================================== */
+    /* Date and venue screens */
 
     #revealScreen,
     #finalScreen {
       display: flex;
-
-      align-items:
-        center;
-
-      justify-content:
-        center;
-
+      align-items: center;
+      justify-content: center;
       padding:
         max(20px, var(--safe-top))
         14px
         max(20px, var(--safe-bottom));
-
-      text-align:
-        center;
-
+      text-align: center;
       background:
         linear-gradient(
           rgba(27,29,23,0.12),
@@ -1340,314 +785,132 @@
     }
 
     .dark-panel {
-      position:
-        relative;
-
-      z-index:
-        5;
-
-      width:
-        min(
-          375px,
-          93vw
-        );
-
-      border:
-        1px solid
-        rgba(226,196,120,0.58);
-
-      border-radius:
-        24px;
-
+      position: relative;
+      z-index: 5;
+      width: min(375px, 93vw);
+      border: 1px solid rgba(226,196,120,0.58);
+      border-radius: 24px;
       background:
         linear-gradient(
           145deg,
           rgba(35,38,31,0.64),
           rgba(54,53,44,0.5)
         );
-
       box-shadow:
-        0 18px 40px
-        rgba(10,12,9,0.3),
-        inset
-        0 0 0 1px
-        rgba(255,246,213,0.08);
-
-      backdrop-filter:
-        blur(6px);
-
-      -webkit-backdrop-filter:
-        blur(6px);
+        0 18px 40px rgba(10,12,9,0.3),
+        inset 0 0 0 1px rgba(255,246,213,0.08);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
     }
 
     .dark-panel::before {
       content: "";
-
-      position:
-        absolute;
-
-      inset:
-        8px;
-
-      border:
-        1px solid
-        rgba(229,202,132,0.18);
-
-      border-radius:
-        17px;
-
-      pointer-events:
-        none;
+      position: absolute;
+      inset: 8px;
+      border: 1px solid rgba(229,202,132,0.18);
+      border-radius: 17px;
+      pointer-events: none;
     }
 
     .ornament {
-      color:
-        #e4c675;
-
-      font-size:
-        16px;
-
-      letter-spacing:
-        7px;
+      color: #e4c675;
+      font-size: 16px;
+      letter-spacing: 7px;
     }
 
     .panel-title {
-      margin-top:
-        6px;
-
-      color:
-        #fff5dc;
-
-      font-size:
-        clamp(
-          28px,
-          7.8vw,
-          36px
-        );
-
-      font-weight:
-        400;
-
-      font-style:
-        italic;
-
-      line-height:
-        1.08;
+      margin-top: 6px;
+      color: #fff5dc;
+      font-size: clamp(28px, 7.8vw, 36px);
+      font-weight: 400;
+      font-style: italic;
+      line-height: 1.08;
     }
 
-    /* Scratch */
-
     .reveal-panel {
-      padding:
-        clamp(
-          18px,
-          3.8vh,
-          27px
-        )
-        15px;
+      padding: clamp(18px, 3.8vh, 27px) 15px;
     }
 
     .scratch-description {
-      max-width:
-        285px;
-
-      margin:
-        6px auto
-        10px;
-
-      color:
-        rgba(
-          240,
-          230,
-          207,
-          0.86
-        );
-
-      font:
-        9px/1.45
-        "Segoe UI",
-        Arial,
-        sans-serif;
+      max-width: 285px;
+      margin: 6px auto 10px;
+      color: rgba(240,230,207,0.86);
+      font: 9px/1.45 "Segoe UI", Arial, sans-serif;
     }
 
     .scratch-card-shell {
-      position:
-        relative;
-
-      width:
-        min(
-          225px,
-          61vw
-        );
-
-      aspect-ratio:
-        1;
-
-      margin:
-        auto;
-
-      padding:
-        8px;
-
-      border:
-        1px solid
-        #c79b48;
-
-      border-radius:
-        18px;
-
-      background:
-        linear-gradient(
-          145deg,
-          #fffaf0,
-          #ead5ac
-        );
-
+      position: relative;
+      width: min(225px, 61vw);
+      aspect-ratio: 1;
+      margin: auto;
+      padding: 8px;
+      border: 1px solid #c79b48;
+      border-radius: 18px;
+      background: linear-gradient(145deg, #fffaf0, #ead5ac);
       box-shadow:
-        0 15px 30px
-        rgba(5,6,4,0.3),
-        inset
-        0 0 0 4px
-        #fff9ec,
-        inset
-        0 0 0 6px
-        rgba(174,125,45,0.46);
+        0 15px 30px rgba(5,6,4,0.3),
+        inset 0 0 0 4px #fff9ec,
+        inset 0 0 0 6px rgba(174,125,45,0.46);
     }
 
     .scratch-square-area {
-      position:
-        relative;
-
-      width:
-        100%;
-
-      height:
-        100%;
-
-      overflow:
-        hidden;
-
-      border:
-        1px solid
-        rgba(158,109,32,0.62);
-
-      border-radius:
-        12px;
-
-      background:
-        #fffaf0;
+      position: relative;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      border: 1px solid rgba(158,109,32,0.62);
+      border-radius: 12px;
+      background: #fffaf0;
     }
 
     .square-result {
-      position:
-        absolute;
-
-      inset:
-        0;
-
-      display:
-        flex;
-
-      flex-direction:
-        column;
-
-      align-items:
-        center;
-
-      justify-content:
-        center;
-
-      padding:
-        13px;
-
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 13px;
       background:
         radial-gradient(
           circle at 50% 35%,
           rgba(221,184,96,0.16),
           transparent 42%
         ),
-        linear-gradient(
-          145deg,
-          #fffdf6,
-          #f2e2c2
-        );
+        linear-gradient(145deg, #fffdf6, #f2e2c2);
     }
 
     .reveal-label {
-      color:
-        #9e7937;
-
-      font:
-        600 7px
-        "Segoe UI",
-        Arial,
-        sans-serif;
-
-      letter-spacing:
-        3px;
-
-      text-transform:
-        uppercase;
+      color: #9e7937;
+      font: 600 7px "Segoe UI", Arial, sans-serif;
+      letter-spacing: 3px;
+      text-transform: uppercase;
     }
 
     .date-day {
-      margin-top:
-        4px;
-
-      color:
-        #3a473b;
-
-      font-size:
-        clamp(
-          49px,
-          14vw,
-          62px
-        );
-
-      line-height:
-        0.88;
+      margin-top: 4px;
+      color: #3a473b;
+      font-size: clamp(49px, 14vw, 62px);
+      line-height: 0.88;
     }
 
     .date-month {
-      margin-top:
-        6px;
-
-      color:
-        #987238;
-
-      font-family:
-        "Segoe Script",
-        cursive;
-
-      font-size:
-        clamp(
-          23px,
-          6.5vw,
-          28px
-        );
+      margin-top: 6px;
+      color: #987238;
+      font-family: "Segoe Script", cursive;
+      font-size: clamp(23px, 6.5vw, 28px);
     }
 
     .date-year {
-      color:
-        #3d483d;
-
-      font-size:
-        21px;
-
-      letter-spacing:
-        4px;
+      color: #3d483d;
+      font-size: 21px;
+      letter-spacing: 4px;
     }
 
     .date-divider {
-      width:
-        85px;
-
-      height:
-        1px;
-
-      margin:
-        8px auto;
-
+      width: 85px;
+      height: 1px;
+      margin: 8px auto;
       background:
         linear-gradient(
           90deg,
@@ -1658,86 +921,42 @@
     }
 
     .date-time {
-      color:
-        #88652f;
-
-      font-size:
-        15px;
+      color: #88652f;
+      font-size: 15px;
     }
 
     #scratchCanvas {
-      position:
-        absolute;
-
-      inset:
-        0;
-
-      z-index:
-        8;
-
-      width:
-        100%;
-
-      height:
-        100%;
-
-      cursor:
-        grab;
-
-      touch-action:
-        none;
-
+      position: absolute;
+      inset: 0;
+      z-index: 8;
+      width: 100%;
+      height: 100%;
+      cursor: grab;
+      touch-action: none;
       transition:
-        opacity
-        0.7s ease,
-        transform
-        0.7s ease;
+        opacity 0.7s ease,
+        transform 0.7s ease;
     }
 
     #scratchCanvas.cleared {
-      opacity:
-        0;
-
-      transform:
-        scale(1.04);
-
-      pointer-events:
-        none;
+      opacity: 0;
+      transform: scale(1.04);
+      pointer-events: none;
     }
 
     #scratchStatus {
-      min-height:
-        12px;
-
-      margin-top:
-        9px;
-
-      color:
-        #efd384;
-
-      font:
-        7px
-        "Segoe UI",
-        Arial,
-        sans-serif;
-
-      letter-spacing:
-        1.2px;
-
-      text-transform:
-        uppercase;
+      min-height: 12px;
+      margin-top: 9px;
+      color: #efd384;
+      font: 7px "Segoe UI", Arial, sans-serif;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
     }
 
     .merged-divider {
-      width:
-        120px;
-
-      height:
-        1px;
-
-      margin:
-        13px auto;
-
+      width: 120px;
+      height: 1px;
+      margin: 13px auto;
       background:
         linear-gradient(
           90deg,
@@ -1748,183 +967,99 @@
     }
 
     .countdown-area {
-      max-height:
-        0;
-
-      overflow:
-        hidden;
-
-      opacity:
-        0;
-
-      transform:
-        translateY(15px);
-
+      max-height: 0;
+      overflow: hidden;
+      opacity: 0;
+      transform: translateY(15px);
       transition:
-        max-height
-        1.2s ease,
-        opacity
-        0.8s ease 0.2s,
-        transform
-        0.8s ease 0.2s;
+        max-height 1.2s ease,
+        opacity 0.8s ease 0.2s,
+        transform 0.8s ease 0.2s;
     }
 
-    .reveal-panel.date-revealed
-    .countdown-area {
-      max-height:
-        260px;
-
-      opacity:
-        1;
-
-      transform:
-        none;
+    .reveal-panel.date-revealed .countdown-area {
+      max-height: 360px;
+      opacity: 1;
+      transform: none;
     }
 
     .countdown-heading {
-      color:
-        #fff5dc;
-
-      font-family:
-        "Segoe Script",
-        cursive;
-
-      font-size:
-        clamp(
-          26px,
-          7vw,
-          32px
-        );
-
-      line-height:
-        1.05;
+      color: #fff5dc;
+      font-family: "Segoe Script", cursive;
+      font-size: clamp(26px, 7vw, 32px);
+      line-height: 1.05;
     }
 
     .countdown-subtitle {
-      margin-top:
-        5px;
-
-      color:
-        #e7ddc5;
-
-      font:
-        6px
-        "Segoe UI",
-        Arial,
-        sans-serif;
-
-      letter-spacing:
-        2px;
-
-      text-transform:
-        uppercase;
+      margin-top: 5px;
+      color: #e7ddc5;
+      font: 6px "Segoe UI", Arial, sans-serif;
+      letter-spacing: 2px;
+      text-transform: uppercase;
     }
 
     .countdown-grid {
-      display:
-        grid;
-
-      grid-template-columns:
-        repeat(4, 1fr);
-
-      gap:
-        4px;
-
-      margin-top:
-        11px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 4px;
+      margin-top: 11px;
     }
 
     .count-box {
-      padding:
-        9px 1px;
-
-      border:
-        1px solid
-        rgba(231,204,132,0.45);
-
-      border-radius:
-        8px;
-
-      background:
-        rgba(255,250,229,0.05);
+      padding: 9px 1px;
+      border: 1px solid rgba(231,204,132,0.45);
+      border-radius: 8px;
+      background: rgba(255,250,229,0.05);
     }
 
     .count-number {
-      display:
-        block;
-
-      color:
-        #f1d68b;
-
-      font-size:
-        clamp(
-          18px,
-          5.3vw,
-          23px
-        );
+      display: block;
+      color: #f1d68b;
+      font-size: clamp(18px, 5.3vw, 23px);
     }
 
     .count-label {
-      display:
-        block;
-
-      margin-top:
-        5px;
-
-      color:
-        #e6dcc3;
-
-      font:
-        5px
-        "Segoe UI",
-        Arial,
-        sans-serif;
-
-      letter-spacing:
-        0.5px;
-
-      text-transform:
-        uppercase;
+      display: block;
+      margin-top: 5px;
+      color: #e6dcc3;
+      font: 5px "Segoe UI", Arial, sans-serif;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
     }
 
-    /* Flowers */
+    .venue-scroll-button {
+      min-width: 190px;
+      margin-top: 15px;
+      background:
+        linear-gradient(
+          145deg,
+          rgba(203,158,70,0.95),
+          rgba(107,73,28,0.96)
+        );
+      color: #fff7e2;
+    }
+
+    .venue-scroll-arrows {
+      color: #fff0bd;
+    }
+
+    /* Flower shower */
 
     .flower-shower {
-      position:
-        absolute;
-
-      inset:
-        0;
-
-      z-index:
-        50;
-
-      overflow:
-        hidden;
-
-      pointer-events:
-        none;
+      position: absolute;
+      inset: 0;
+      z-index: 50;
+      overflow: hidden;
+      pointer-events: none;
     }
 
     .falling-piece {
-      position:
-        absolute;
-
-      left:
-        var(--left);
-
-      top:
-        -50px;
-
-      width:
-        var(--size);
-
-      height:
-        var(--size);
-
-      opacity:
-        0;
-
+      position: absolute;
+      left: var(--left);
+      top: -50px;
+      width: var(--size);
+      height: var(--size);
+      opacity: 0;
       animation:
         flowerFall
         var(--duration)
@@ -1935,44 +1070,23 @@
 
     .falling-piece.petal::before {
       content: "";
-
-      position:
-        absolute;
-
+      position: absolute;
       inset: 0;
-
-      border-radius:
-        80% 20%
-        65% 35%;
-
-      background:
-        var(--piece-color);
+      border-radius: 80% 20% 65% 35%;
+      background: var(--piece-color);
     }
 
     .falling-piece.flower::before {
-      content:
-        "✿";
-
-      color:
-        var(--piece-color);
-
-      font-size:
-        var(--size);
+      content: "✿";
+      color: var(--piece-color);
+      font-size: var(--size);
     }
 
     .falling-piece.leaf::before {
       content: "";
-
-      position:
-        absolute;
-
-      inset:
-        0;
-
-      border-radius:
-        100% 0
-        100% 0;
-
+      position: absolute;
+      inset: 0;
+      border-radius: 100% 0 100% 0;
       background:
         linear-gradient(
           135deg,
@@ -1983,14 +1097,11 @@
 
     @keyframes flowerFall {
       8% {
-        opacity:
-          1;
+        opacity: 1;
       }
 
       100% {
-        opacity:
-          0;
-
+        opacity: 0;
         transform:
           translate3d(
             var(--drift),
@@ -2001,255 +1112,111 @@
       }
     }
 
-    /* =====================================
-       FINAL SCREEN
-    ====================================== */
+    /* Venue screen */
 
     .final-panel {
-      padding:
-        clamp(
-          19px,
-          4vh,
-          30px
-        )
-        19px;
+      padding: clamp(19px, 4vh, 30px) 19px;
     }
 
     .venue-icon {
-      width:
-        45px;
-
-      height:
-        45px;
-
-      margin:
-        10px auto 8px;
-
-      display:
-        flex;
-
-      align-items:
-        center;
-
-      justify-content:
-        center;
-
-      border:
-        1px solid
-        rgba(230,199,117,0.65);
-
-      border-radius:
-        50%;
-
-      color:
-        #e3c36f;
+      width: 45px;
+      height: 45px;
+      margin: 10px auto 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid rgba(230,199,117,0.65);
+      border-radius: 50%;
+      color: #e3c36f;
     }
 
     .venue-name {
-      color:
-        #fff5dd;
-
-      font-family:
-        "Segoe Script",
-        cursive;
-
-      font-size:
-        clamp(
-          25px,
-          7vw,
-          32px
-        );
+      color: #fff5dd;
+      font-family: "Segoe Script", cursive;
+      font-size: clamp(25px, 7vw, 32px);
     }
 
     .venue-city {
-      margin-top:
-        5px;
-
-      color:
-        #e7cd89;
-
-      font:
-        8px
-        "Segoe UI",
-        Arial,
-        sans-serif;
-
-      letter-spacing:
-        2px;
-
-      text-transform:
-        uppercase;
+      margin-top: 5px;
+      color: #e7cd89;
+      font: 8px "Segoe UI", Arial, sans-serif;
+      letter-spacing: 2px;
+      text-transform: uppercase;
     }
 
     .venue-address {
-      margin-top:
-        6px;
-
-      color:
-        #e3dac5;
-
-      font:
-        8px
-        "Segoe UI",
-        Arial,
-        sans-serif;
+      margin-top: 6px;
+      color: #e3dac5;
+      font: 8px "Segoe UI", Arial, sans-serif;
     }
 
     .map-button {
-      display:
-        inline-block;
-
-      margin-top:
-        11px;
-
-      padding:
-        11px 19px;
-
-      border:
-        1px solid
-        rgba(230,198,115,0.7);
-
-      border-radius:
-        28px;
-
-      background:
-        linear-gradient(
-          145deg,
-          #c59942,
-          #714d1d
-        );
-
-      color:
-        #fff7e2;
-
-      text-decoration:
-        none;
-
-      font:
-        7px
-        "Segoe UI",
-        Arial,
-        sans-serif;
-
-      letter-spacing:
-        2px;
-
-      text-transform:
-        uppercase;
+      display: inline-block;
+      margin-top: 11px;
+      padding: 11px 19px;
+      border: 1px solid rgba(230,198,115,0.7);
+      border-radius: 28px;
+      background: linear-gradient(145deg, #c59942, #714d1d);
+      color: #fff7e2;
+      text-decoration: none;
+      font: 7px "Segoe UI", Arial, sans-serif;
+      letter-spacing: 2px;
+      text-transform: uppercase;
     }
 
     .final-divider {
-      display:
-        flex;
-
-      align-items:
-        center;
-
-      width:
-        140px;
-
-      margin:
-        15px auto;
+      display: flex;
+      align-items: center;
+      width: 140px;
+      margin: 15px auto;
     }
 
     .final-divider::before,
     .final-divider::after {
       content: "";
-
       flex: 1;
-
-      height:
-        1px;
-
-      background:
-        linear-gradient(
-          90deg,
-          transparent,
-          #d8b869
-        );
+      height: 1px;
+      background: linear-gradient(90deg, transparent, #d8b869);
     }
 
     .final-divider::after {
-      transform:
-        rotate(180deg);
+      transform: rotate(180deg);
     }
 
     .final-divider span {
-      margin:
-        0 9px;
-
-      color:
-        #e4c675;
+      margin: 0 9px;
+      color: #e4c675;
     }
 
     .dua-arabic {
-      color:
-        #f0d589;
-
+      color: #f0d589;
       font-family:
         "Geeza Pro",
         "Traditional Arabic",
         serif;
-
-      font-size:
-        clamp(
-          18px,
-          5.2vw,
-          23px
-        );
-
-      line-height:
-        1.55;
+      font-size: clamp(18px, 5.2vw, 23px);
+      line-height: 1.55;
     }
 
     .dua-transliteration {
-      margin-top:
-        8px;
-
-      color:
-        #f4ead1;
-
-      font-size:
-        clamp(
-          11px,
-          3vw,
-          13px
-        );
-
-      font-style:
-        italic;
-
-      line-height:
-        1.45;
+      margin-top: 8px;
+      color: #f4ead1;
+      font-size: clamp(11px, 3vw, 13px);
+      font-style: italic;
+      line-height: 1.45;
     }
 
     .dua-meaning {
-      max-width:
-        290px;
-
-      margin:
-        7px auto 0;
-
-      color:
-        #ddd4c0;
-
-      font:
-        8px/1.5
-        "Segoe UI",
-        Arial,
-        sans-serif;
+      max-width: 290px;
+      margin: 7px auto 0;
+      color: #ddd4c0;
+      font: 8px/1.5 "Segoe UI", Arial, sans-serif;
     }
 
     .closing-line {
-      width:
-        60px;
-
-      height:
-        1px;
-
-      margin:
-        11px auto;
-
+      width: 60px;
+      height: 1px;
+      margin: 11px auto;
       background:
         linear-gradient(
           90deg,
@@ -2260,238 +1227,99 @@
     }
 
     .closing-title {
-      color:
-        #fff5dd;
-
-      font-size:
-        clamp(
-          19px,
-          5.5vw,
-          24px
-        );
-
-      font-style:
-        italic;
-
-      line-height:
-        1.12;
+      color: #fff5dd;
+      font-size: clamp(19px, 5.5vw, 24px);
+      font-style: italic;
+      line-height: 1.12;
     }
 
     .closing-message {
-      max-width:
-        300px;
-
-      margin:
-        7px auto 0;
-
-      color:
-        #ddd4c1;
-
-      font:
-        8px/1.5
-        "Segoe UI",
-        Arial,
-        sans-serif;
+      max-width: 300px;
+      margin: 7px auto 0;
+      color: #ddd4c1;
+      font: 8px/1.5 "Segoe UI", Arial, sans-serif;
     }
 
     .closing-couple {
-      margin-top:
-        10px;
-
-      color:
-        #efd384;
-
-      font:
-        7px/1.4
-        "Segoe UI",
-        Arial,
-        sans-serif;
-
-      letter-spacing:
-        1.6px;
-
-      text-transform:
-        uppercase;
+      margin-top: 10px;
+      color: #efd384;
+      font: 7px/1.4 "Segoe UI", Arial, sans-serif;
+      letter-spacing: 1.6px;
+      text-transform: uppercase;
     }
 
     .restart-button {
-      margin-top:
-        10px;
-
-      padding:
-        9px 18px;
-
-      cursor:
-        pointer;
-
-      border:
-        1px solid
-        rgba(225,194,111,0.62);
-
-      border-radius:
-        25px;
-
-      background:
-        transparent;
-
-      color:
-        #eee1bf;
-
-      font:
-        7px
-        "Segoe UI",
-        Arial,
-        sans-serif;
-
-      letter-spacing:
-        2px;
-
-      text-transform:
-        uppercase;
+      margin-top: 10px;
+      padding: 9px 18px;
+      cursor: pointer;
+      border: 1px solid rgba(225,194,111,0.62);
+      border-radius: 25px;
+      background: transparent;
+      color: #eee1bf;
+      font: 7px "Segoe UI", Arial, sans-serif;
+      letter-spacing: 2px;
+      text-transform: uppercase;
     }
-
-    /* Short phones */
 
     @media (max-height: 700px) {
       #coupleScreen {
-        padding-top:
-          5px;
-
-        padding-bottom:
-          5px;
+        padding-top: 5px;
+        padding-bottom: 5px;
       }
 
       .bismillah {
-        font-size:
-          18px;
-      }
-
-      .faith-heading {
-        font-size:
-          6.3px;
+        font-size: 18px;
       }
 
       .blessing-copy {
-        margin:
-          1px auto;
-
-        font-size:
-          8.8px;
+        font-size: 8.8px;
       }
 
       .couple-name {
-        margin-top:
-          2px;
-
-        font-size:
-          31px;
+        font-size: 31px;
       }
 
       .couple-name.long {
-        font-size:
-          27px;
+        font-size: 25px;
       }
 
       .parent-role {
-        margin-top:
-          1px;
-
-        font-size:
-          8.5px;
+        font-size: 8.5px;
       }
 
-      .tagline {
-        margin-top:
-          2px;
-
-        font-size:
-          4.8px;
-      }
-
-      .continue-cue {
-        min-width:
-          190px;
-
-        margin-top:
-          4px;
-
-        padding:
-          5px 14px 3px;
-      }
-
-      .continue-text {
-        font-size:
-          5.3px;
-      }
-
-      .continue-arrows {
-        height:
-          15px;
-      }
-
-      .continue-arrows span {
-        height:
-          8px;
-
-        font-size:
-          16px;
-
-        line-height:
-          8px;
+      .scratch-card-shell {
+        width: min(185px, 53vw);
       }
 
       .reveal-panel,
       .final-panel {
-        padding:
-          12px 16px;
-      }
-
-      .scratch-card-shell {
-        width:
-          min(
-            185px,
-            53vw
-          );
-      }
-
-      .dua-arabic {
-        font-size:
-          17px;
+        padding: 12px 16px;
       }
     }
 
     @media (min-width: 431px) {
       #openingScreen {
-        left:
-          50%;
-
-        transform:
-          translateX(-50%);
+        left: 50%;
+        transform: translateX(-50%);
       }
     }
 
     @media (prefers-reduced-motion: reduce) {
       html {
-        scroll-behavior:
-          auto;
+        scroll-behavior: auto;
       }
 
       *,
       *::before,
       *::after {
-        animation-duration:
-          0.01ms !important;
-
-        transition-duration:
-          0.01ms !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
       }
     }
   </style>
 </head>
 
 <body class="locked">
-
-  <!-- Audio -->
 
   <audio
     id="backgroundAudio"
@@ -2514,14 +1342,9 @@
     🔊
   </button>
 
-  <!-- ===================================
-       SCREEN 1
-  ==================================== -->
+  <!-- Opening screen -->
 
-  <section
-    id="openingScreen"
-    class="screen"
-  >
+  <section id="openingScreen" class="screen">
 
     <div class="opening-frame"></div>
 
@@ -2539,10 +1362,7 @@
 
     <div class="envelope-stage">
 
-      <div
-        class="envelope-box"
-        id="envelopeBox"
-      >
+      <div class="envelope-box" id="envelopeBox">
 
         <div class="envelope-back"></div>
         <div class="envelope-interior"></div>
@@ -2590,14 +1410,9 @@
 
   </section>
 
-  <!-- ===================================
-       SCREEN 2
-  ==================================== -->
+  <!-- Couple screen -->
 
-  <section
-    id="coupleScreen"
-    class="screen"
-  >
+  <section id="coupleScreen" class="screen">
 
     <div class="couple-content">
 
@@ -2625,7 +1440,7 @@
       </div>
 
       <div class="couple-name">
-        Sameena Sultana
+        Sameena Sulthana
       </div>
 
       <div class="parent-role">
@@ -2633,7 +1448,7 @@
       </div>
 
       <div class="parent-name">
-        Amjad &amp; Asra
+        Amjad Ali
       </div>
 
       <div class="ampersand">
@@ -2641,7 +1456,7 @@
       </div>
 
       <div class="couple-name long">
-        Mohammed Faisal Hussain
+        Mohammad Faisal Hussain Kagzi
       </div>
 
       <div class="parent-role">
@@ -2649,28 +1464,16 @@
       </div>
 
       <div class="parent-name">
-        Taher &amp; XXXXX
+        Mohammad Taher Hussain Kagzi
       </div>
 
       <div class="tagline">
-
         Two Hearts
-
-        <span>
-          ♥
-        </span>
-
+        <span>♥</span>
         One Deen
-
-        <span>
-          ♥
-        </span>
-
+        <span>♥</span>
         A Lifetime Together
-
       </div>
-
-      <!-- Enhanced Continue Cue -->
 
       <button
         type="button"
@@ -2679,23 +1482,13 @@
         aria-label="Continue to our special day"
       >
 
-        <span class="continue-text">
+        <span>
           Continue to our special day
         </span>
 
-        <span
-          class="continue-arrows"
-          aria-hidden="true"
-        >
-
-          <span>
-            ⌄
-          </span>
-
-          <span>
-            ⌄
-          </span>
-
+        <span class="continue-arrows" aria-hidden="true">
+          <span>⌄</span>
+          <span>⌄</span>
         </span>
 
       </button>
@@ -2704,14 +1497,9 @@
 
   </section>
 
-  <!-- ===================================
-       SCREEN 3
-  ==================================== -->
+  <!-- Date and countdown screen -->
 
-  <section
-    id="revealScreen"
-    class="screen"
-  >
+  <section id="revealScreen" class="screen">
 
     <div
       class="flower-shower"
@@ -2719,10 +1507,7 @@
       aria-hidden="true"
     ></div>
 
-    <div
-      class="dark-panel reveal-panel"
-      id="revealPanel"
-    >
+    <div class="dark-panel reveal-panel" id="revealPanel">
 
       <div class="ornament">
         ◇ ❦ ◇
@@ -2780,10 +1565,7 @@
 
       </div>
 
-      <div
-        id="scratchStatus"
-        aria-live="polite"
-      >
+      <div id="scratchStatus" aria-live="polite">
         Start scratching the gold card
       </div>
 
@@ -2802,66 +1584,44 @@
         <div class="countdown-grid">
 
           <div class="count-box">
-
-            <span
-              class="count-number"
-              id="days"
-            >
-              00
-            </span>
-
-            <span class="count-label">
-              Days
-            </span>
-
+            <span class="count-number" id="days">00</span>
+            <span class="count-label">Days</span>
           </div>
 
           <div class="count-box">
-
-            <span
-              class="count-number"
-              id="hours"
-            >
-              00
-            </span>
-
-            <span class="count-label">
-              Hours
-            </span>
-
+            <span class="count-number" id="hours">00</span>
+            <span class="count-label">Hours</span>
           </div>
 
           <div class="count-box">
-
-            <span
-              class="count-number"
-              id="minutes"
-            >
-              00
-            </span>
-
-            <span class="count-label">
-              Minutes
-            </span>
-
+            <span class="count-number" id="minutes">00</span>
+            <span class="count-label">Minutes</span>
           </div>
 
           <div class="count-box">
-
-            <span
-              class="count-number"
-              id="seconds"
-            >
-              00
-            </span>
-
-            <span class="count-label">
-              Seconds
-            </span>
-
+            <span class="count-number" id="seconds">00</span>
+            <span class="count-label">Seconds</span>
           </div>
 
         </div>
+
+        <button
+          type="button"
+          class="venue-scroll-button"
+          id="venueScrollButton"
+          aria-label="Continue to venue details"
+        >
+
+          <span>
+            Continue to Venue
+          </span>
+
+          <span class="venue-scroll-arrows" aria-hidden="true">
+            <span>⌄</span>
+            <span>⌄</span>
+          </span>
+
+        </button>
 
       </div>
 
@@ -2869,14 +1629,9 @@
 
   </section>
 
-  <!-- ===================================
-       SCREEN 4
-  ==================================== -->
+  <!-- Venue screen -->
 
-  <section
-    id="finalScreen"
-    class="screen"
-  >
+  <section id="finalScreen" class="screen">
 
     <div class="dark-panel final-panel">
 
@@ -2897,7 +1652,7 @@
       </div>
 
       <div class="venue-name">
-        H-Convention Center
+        Sri Sai Balaji Gardens
       </div>
 
       <div class="venue-city">
@@ -2905,12 +1660,12 @@
       </div>
 
       <div class="venue-address">
-        H-Convention Center, Medak
+        Sri Sai Balaji Gardens, Medak
       </div>
 
       <a
         class="map-button"
-        href="https://www.google.com/maps/place/H+Convention/@18.0639942,78.276655,17z/data=!3m1!4b1!4m6!3m5!1s0x3bcc15dfa5049e01:0xcd1ca00d99403e1e!8m2!3d18.0639942!4d78.2792299!16s%2Fg%2F11l5dl6g9t"
+        href="https://www.google.com/maps/place/sri+sai+balaji+gardens+medak/data=!4m2!3m1!1s0x3bcc151a27341181:0x7d5e42fa937c1948?sa=X&amp;ved=1t:242&amp;ictx=111"
         target="_blank"
         rel="noopener noreferrer"
       >
@@ -2918,9 +1673,7 @@
       </a>
 
       <div class="final-divider">
-        <span>
-          ❦
-        </span>
+        <span>❦</span>
       </div>
 
       <div class="dua-arabic">
@@ -2954,7 +1707,7 @@
       </div>
 
       <div class="closing-couple">
-        Sameena Sultana ♥ Mohammed Faisal Hussain
+        Sameena Sulthana ♥ Mohammad Faisal Hussain Kagzi
       </div>
 
       <button
@@ -2970,49 +1723,35 @@
   </section>
 
   <script>
-    /* =====================================
-       ELEMENTS
-    ====================================== */
-
     const openingScreen =
-      document.getElementById(
-        "openingScreen"
-      );
+      document.getElementById("openingScreen");
 
     const envelopeBox =
-      document.getElementById(
-        "envelopeBox"
-      );
+      document.getElementById("envelopeBox");
 
     const waxSeal =
-      document.getElementById(
-        "waxSeal"
-      );
+      document.getElementById("waxSeal");
 
     const backgroundAudio =
-      document.getElementById(
-        "backgroundAudio"
-      );
+      document.getElementById("backgroundAudio");
 
     const audioControl =
-      document.getElementById(
-        "audioControl"
-      );
+      document.getElementById("audioControl");
 
     const continueCue =
-      document.getElementById(
-        "continueCue"
-      );
+      document.getElementById("continueCue");
 
     const revealScreen =
-      document.getElementById(
-        "revealScreen"
-      );
+      document.getElementById("revealScreen");
+
+    const venueScrollButton =
+      document.getElementById("venueScrollButton");
+
+    const finalScreen =
+      document.getElementById("finalScreen");
 
     const canvas =
-      document.getElementById(
-        "scratchCanvas"
-      );
+      document.getElementById("scratchCanvas");
 
     const ctx =
       canvas.getContext(
@@ -3023,79 +1762,43 @@
       );
 
     const area =
-      document.querySelector(
-        ".scratch-square-area"
-      );
+      document.querySelector(".scratch-square-area");
 
-    const status =
-      document.getElementById(
-        "scratchStatus"
-      );
+    const statusText =
+      document.getElementById("scratchStatus");
 
     const shower =
-      document.getElementById(
-        "flowerShower"
-      );
+      document.getElementById("flowerShower");
 
     const panel =
-      document.getElementById(
-        "revealPanel"
-      );
+      document.getElementById("revealPanel");
 
     const restartButton =
-      document.getElementById(
-        "restartButton"
-      );
+      document.getElementById("restartButton");
 
-    let invitationOpened =
-      false;
+    let invitationOpened = false;
+    let audioMuted = false;
+    let scratching = false;
+    let complete = false;
+    let lastX = 0;
+    let lastY = 0;
+    let counter = 0;
 
-    let audioMuted =
-      false;
-
-    let audioWasPlayingBeforeHidden =
-      false;
-
-    let scratching =
-      false;
-
-    let complete =
-      false;
-
-    let lastX =
-      0;
-
-    let lastY =
-      0;
-
-    let counter =
-      0;
-
-    /* =====================================
-       ENVELOPE + MUSIC
-    ====================================== */
+    /* Open invitation */
 
     waxSeal.addEventListener(
       "click",
       function () {
 
-        if (
-          invitationOpened
-        ) {
+        if (invitationOpened) {
           return;
         }
 
-        invitationOpened =
-          true;
+        invitationOpened = true;
 
-        backgroundAudio.volume =
-          0.35;
-
-        backgroundAudio.muted =
-          false;
-
-        audioMuted =
-          false;
+        backgroundAudio.volume = 0.35;
+        backgroundAudio.muted = false;
+        audioMuted = false;
 
         backgroundAudio
           .play()
@@ -3104,13 +1807,9 @@
 
               audioControl
                 .classList
-                .add(
-                  "visible"
-                );
+                .add("visible");
 
-              audioControl
-                .textContent =
-                "🔊";
+              audioControl.textContent = "🔊";
 
             }
           )
@@ -3127,24 +1826,18 @@
 
         openingScreen
           .classList
-          .add(
-            "opening-active"
-          );
+          .add("opening-active");
 
         envelopeBox
           .classList
-          .add(
-            "opening-active"
-          );
+          .add("opening-active");
 
         setTimeout(
           function () {
 
             openingScreen
               .classList
-              .add(
-                "finished"
-              );
+              .add("finished");
 
           },
           1750
@@ -3153,24 +1846,17 @@
         setTimeout(
           function () {
 
-            openingScreen
-              .style
-              .display =
-              "none";
+            openingScreen.style.display = "none";
 
             document
               .body
               .classList
-              .remove(
-                "locked"
-              );
+              .remove("locked");
 
             document
               .body
               .classList
-              .add(
-                "reveal-couple"
-              );
+              .add("reveal-couple");
 
             window.scrollTo({
               top: 0,
@@ -3184,141 +1870,96 @@
       }
     );
 
-    /* =====================================
-       AUDIO CONTROL
-    ====================================== */
+    /* Audio control */
 
-    audioControl
-      .addEventListener(
-        "click",
-        function () {
+    audioControl.addEventListener(
+      "click",
+      function () {
 
-          audioMuted =
-            !audioMuted;
+        audioMuted = !audioMuted;
+        backgroundAudio.muted = audioMuted;
 
-          backgroundAudio.muted =
-            audioMuted;
+        if (audioMuted) {
 
-          if (
-            audioMuted
-          ) {
+          audioControl.textContent = "🔇";
 
-            audioControl.textContent =
-              "🔇";
+          audioControl.setAttribute(
+            "aria-label",
+            "Play background audio"
+          );
 
-            audioControl
-              .setAttribute(
-                "aria-label",
-                "Play background audio"
-              );
+        } else {
 
-          } else {
+          audioControl.textContent = "🔊";
 
-            audioControl.textContent =
-              "🔊";
+          audioControl.setAttribute(
+            "aria-label",
+            "Mute background audio"
+          );
 
-            audioControl
-              .setAttribute(
-                "aria-label",
-                "Mute background audio"
-              );
-
-            backgroundAudio
-              .play()
-              .catch(
-                function () {}
-              );
-
-          }
+          backgroundAudio
+            .play()
+            .catch(function () {});
 
         }
-      );
 
-    /* =====================================
-       PAUSE AUDIO IN BACKGROUND
-    ====================================== */
+      }
+    );
 
-    document
-      .addEventListener(
-        "visibilitychange",
-        function () {
+    document.addEventListener(
+      "visibilitychange",
+      function () {
 
-          if (
-            document.hidden
-          ) {
-
-            audioWasPlayingBeforeHidden =
-              invitationOpened &&
-              !backgroundAudio.paused &&
-              !backgroundAudio.muted;
-
-            backgroundAudio.pause();
-
-            return;
-          }
-
-          if (
-            invitationOpened &&
-            audioWasPlayingBeforeHidden &&
-            !audioMuted
-          ) {
-
-            backgroundAudio
-              .play()
-              .catch(
-                function () {}
-              );
-
-          }
-
-          audioWasPlayingBeforeHidden =
-            false;
-
-        }
-      );
-
-    window
-      .addEventListener(
-        "pagehide",
-        function () {
-
-          audioWasPlayingBeforeHidden =
-            invitationOpened &&
-            !backgroundAudio.paused &&
-            !backgroundAudio.muted;
+        if (document.hidden) {
 
           backgroundAudio.pause();
 
-        }
-      );
+        } else if (
+          invitationOpened &&
+          !audioMuted
+        ) {
 
-    /* =====================================
-       CONTINUE BUTTON
-    ====================================== */
-
-    continueCue
-      .addEventListener(
-        "click",
-        function () {
-
-          revealScreen
-            .scrollIntoView({
-              behavior: "smooth",
-              block: "start"
-            });
+          backgroundAudio
+            .play()
+            .catch(function () {});
 
         }
-      );
 
-    /* =====================================
-       SCRATCH SETUP
-    ====================================== */
+      }
+    );
+
+    /* Navigation */
+
+    continueCue.addEventListener(
+      "click",
+      function () {
+
+        revealScreen.scrollIntoView({
+          behavior: "smooth",
+          block: "start"
+        });
+
+      }
+    );
+
+    venueScrollButton.addEventListener(
+      "click",
+      function () {
+
+        finalScreen.scrollIntoView({
+          behavior: "smooth",
+          block: "start"
+        });
+
+      }
+    );
+
+    /* Scratch-card setup */
 
     function setup() {
 
       const rectangle =
-        area
-          .getBoundingClientRect();
+        area.getBoundingClientRect();
 
       const scale =
         Math.max(
@@ -3328,23 +1969,19 @@
 
       canvas.width =
         Math.round(
-          rectangle.width *
-          scale
+          rectangle.width * scale
         );
 
       canvas.height =
         Math.round(
-          rectangle.height *
-          scale
+          rectangle.height * scale
         );
 
       canvas.style.width =
-        rectangle.width +
-        "px";
+        rectangle.width + "px";
 
       canvas.style.height =
-        rectangle.height +
-        "px";
+        rectangle.height + "px";
 
       ctx.setTransform(
         scale,
@@ -3362,17 +1999,9 @@
 
     }
 
-    /* =====================================
-       DRAW SCRATCH COVER
-    ====================================== */
+    function draw(width, height) {
 
-    function draw(
-      width,
-      height
-    ) {
-
-      ctx.globalCompositeOperation =
-        "source-over";
+      ctx.globalCompositeOperation = "source-over";
 
       ctx.clearRect(
         0,
@@ -3389,33 +2018,13 @@
           height
         );
 
-      gradient.addColorStop(
-        0,
-        "#79531d"
-      );
+      gradient.addColorStop(0, "#79531d");
+      gradient.addColorStop(0.22, "#d6ae52");
+      gradient.addColorStop(0.48, "#a2752e");
+      gradient.addColorStop(0.72, "#efd082");
+      gradient.addColorStop(1, "#76501a");
 
-      gradient.addColorStop(
-        0.22,
-        "#d6ae52"
-      );
-
-      gradient.addColorStop(
-        0.48,
-        "#a2752e"
-      );
-
-      gradient.addColorStop(
-        0.72,
-        "#efd082"
-      );
-
-      gradient.addColorStop(
-        1,
-        "#76501a"
-      );
-
-      ctx.fillStyle =
-        gradient;
+      ctx.fillStyle = gradient;
 
       ctx.fillRect(
         0,
@@ -3449,8 +2058,7 @@
         "rgba(81,48,8,0.28)"
       );
 
-      ctx.fillStyle =
-        shine;
+      ctx.fillStyle = shine;
 
       ctx.fillRect(
         0,
@@ -3477,11 +2085,7 @@
 
         ctx.fillStyle =
           "rgba(255,239,181," +
-          (
-            Math.random() *
-            0.5 +
-            0.13
-          ) +
+          (Math.random() * 0.5 + 0.13) +
           ")";
 
         ctx.fill();
@@ -3491,8 +2095,7 @@
       ctx.strokeStyle =
         "rgba(255,239,187,0.72)";
 
-      ctx.lineWidth =
-        1.4;
+      ctx.lineWidth = 1.4;
 
       ctx.strokeRect(
         9,
@@ -3504,14 +2107,10 @@
       ctx.fillStyle =
         "rgba(255,248,221,0.97)";
 
-      ctx.textAlign =
-        "center";
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
 
-      ctx.textBaseline =
-        "middle";
-
-      ctx.font =
-        "17px Georgia, serif";
+      ctx.font = "17px Georgia, serif";
 
       ctx.fillText(
         "◇  ❦  ◇",
@@ -3539,13 +2138,10 @@
 
     }
 
-    function pointerPosition(
-      event
-    ) {
+    function pointerPosition(event) {
 
       const rectangle =
-        canvas
-          .getBoundingClientRect();
+        canvas.getBoundingClientRect();
 
       const pointer =
         event.touches &&
@@ -3554,7 +2150,6 @@
           : event;
 
       return {
-
         x:
           pointer.clientX -
           rectangle.left,
@@ -3562,15 +2157,11 @@
         y:
           pointer.clientY -
           rectangle.top
-
       };
 
     }
 
-    function erase(
-      x,
-      y
-    ) {
+    function erase(x, y) {
 
       ctx.globalCompositeOperation =
         "destination-out";
@@ -3589,31 +2180,21 @@
 
     }
 
-    function start(
-      event
-    ) {
+    function start(event) {
 
-      if (
-        complete
-      ) {
+      if (complete) {
         return;
       }
 
       event.preventDefault();
 
-      scratching =
-        true;
+      scratching = true;
 
       const point =
-        pointerPosition(
-          event
-        );
+        pointerPosition(event);
 
-      lastX =
-        point.x;
-
-      lastY =
-        point.y;
+      lastX = point.x;
+      lastY = point.y;
 
       erase(
         point.x,
@@ -3622,9 +2203,7 @@
 
     }
 
-    function move(
-      event
-    ) {
+    function move(event) {
 
       if (
         !scratching ||
@@ -3636,21 +2215,14 @@
       event.preventDefault();
 
       const point =
-        pointerPosition(
-          event
-        );
+        pointerPosition(event);
 
       ctx.globalCompositeOperation =
         "destination-out";
 
-      ctx.lineWidth =
-        40;
-
-      ctx.lineCap =
-        "round";
-
-      ctx.lineJoin =
-        "round";
+      ctx.lineWidth = 40;
+      ctx.lineCap = "round";
+      ctx.lineJoin = "round";
 
       ctx.beginPath();
 
@@ -3671,22 +2243,14 @@
         point.y
       );
 
-      lastX =
-        point.x;
+      lastX = point.x;
+      lastY = point.y;
 
-      lastY =
-        point.y;
+      counter += 1;
 
-      counter +=
-        1;
+      if (counter >= 10) {
 
-      if (
-        counter >= 10
-      ) {
-
-        counter =
-          0;
-
+        counter = 0;
         check();
 
       }
@@ -3695,24 +2259,18 @@
 
     function stop() {
 
-      if (
-        !scratching
-      ) {
+      if (!scratching) {
         return;
       }
 
-      scratching =
-        false;
-
+      scratching = false;
       check();
 
     }
 
     function check() {
 
-      if (
-        complete
-      ) {
+      if (complete) {
         return;
       }
 
@@ -3724,11 +2282,8 @@
           canvas.height
         ).data;
 
-      let clear =
-        0;
-
-      let checked =
-        0;
+      let clear = 0;
+      let checked = 0;
 
       for (
         let index = 3;
@@ -3736,16 +2291,10 @@
         index += 64
       ) {
 
-        checked +=
-          1;
+        checked += 1;
 
-        if (
-          data[index] < 40
-        ) {
-
-          clear +=
-            1;
-
+        if (data[index] < 40) {
+          clear += 1;
         }
 
       }
@@ -3757,15 +2306,13 @@
           100
         );
 
-      if (
-        percentage >= 45
-      ) {
+      if (percentage >= 45) {
 
         finish();
 
       } else {
 
-        status.textContent =
+        statusText.textContent =
           percentage +
           "% revealed - keep scratching";
 
@@ -3775,32 +2322,23 @@
 
     function finish() {
 
-      if (
-        complete
-      ) {
+      if (complete) {
         return;
       }
 
-      complete =
-        true;
-
-      scratching =
-        false;
+      complete = true;
+      scratching = false;
 
       canvas
         .classList
-        .add(
-          "cleared"
-        );
+        .add("cleared");
 
-      status.textContent =
+      statusText.textContent =
         "The special date has been revealed ✨";
 
       panel
         .classList
-        .add(
-          "date-revealed"
-        );
+        .add("date-revealed");
 
       flowers();
 
@@ -3808,8 +2346,7 @@
 
     function flowers() {
 
-      shower.innerHTML =
-        "";
+      shower.innerHTML = "";
 
       const colors = [
         "#fffaf0",
@@ -3826,10 +2363,7 @@
       ) {
 
         const piece =
-          document
-            .createElement(
-              "span"
-            );
+          document.createElement("span");
 
         const typeValue =
           Math.random();
@@ -3837,80 +2371,43 @@
         piece.className =
           "falling-piece";
 
-        if (
-          typeValue > 0.72
-        ) {
+        if (typeValue > 0.72) {
 
-          piece
-            .classList
-            .add(
-              "flower"
-            );
+          piece.classList.add("flower");
 
-        } else if (
-          typeValue > 0.56
-        ) {
+        } else if (typeValue > 0.56) {
 
-          piece
-            .classList
-            .add(
-              "leaf"
-            );
+          piece.classList.add("leaf");
 
         } else {
 
-          piece
-            .classList
-            .add(
-              "petal"
-            );
+          piece.classList.add("petal");
 
         }
 
         piece.style.setProperty(
           "--left",
-          Math.random() *
-          100 +
-          "%"
+          Math.random() * 100 + "%"
         );
 
         piece.style.setProperty(
           "--size",
-          (
-            9 +
-            Math.random() *
-            16
-          ) +
-          "px"
+          (9 + Math.random() * 16) + "px"
         );
 
         piece.style.setProperty(
           "--duration",
-          (
-            2.8 +
-            Math.random() *
-            2.5
-          ) +
-          "s"
+          (2.8 + Math.random() * 2.5) + "s"
         );
 
         piece.style.setProperty(
           "--delay",
-          (
-            Math.random() *
-            1.25
-          ) +
-          "s"
+          (Math.random() * 1.25) + "s"
         );
 
         piece.style.setProperty(
           "--drift",
-          (
-            -55 +
-            Math.random() *
-            110
-          ) +
-          "px"
+          (-55 + Math.random() * 110) + "px"
         );
 
         piece.style.setProperty(
@@ -3923,18 +2420,14 @@
           ]
         );
 
-        shower
-          .appendChild(
-            piece
-          );
+        shower.appendChild(piece);
 
       }
 
       setTimeout(
         function () {
 
-          shower.innerHTML =
-            "";
+          shower.innerHTML = "";
 
         },
         6500
@@ -3983,9 +2476,7 @@
       stop
     );
 
-    /* =====================================
-       COUNTDOWN
-    ====================================== */
+    /* Countdown */
 
     const weddingDate =
       new Date(
@@ -3995,76 +2486,55 @@
     function countdown() {
 
       const distance =
-        weddingDate -
-        Date.now();
+        Math.max(
+          0,
+          weddingDate - Date.now()
+        );
 
       const values = {
-
-        days: 0,
-        hours: 0,
-        minutes: 0,
-        seconds: 0
-
-      };
-
-      if (
-        distance > 0
-      ) {
-
-        values.days =
+        days:
           Math.floor(
-            distance /
-            86400000
-          );
+            distance / 86400000
+          ),
 
-        values.hours =
+        hours:
           Math.floor(
             (
               distance %
               86400000
             ) /
             3600000
-          );
+          ),
 
-        values.minutes =
+        minutes:
           Math.floor(
             (
               distance %
               3600000
             ) /
             60000
-          );
+          ),
 
-        values.seconds =
+        seconds:
           Math.floor(
             (
               distance %
               60000
             ) /
             1000
-          );
-
-      }
+          )
+      };
 
       Object
-        .keys(
-          values
-        )
+        .keys(values)
         .forEach(
           function (key) {
 
             document
-              .getElementById(
-                key
-              )
+              .getElementById(key)
               .textContent =
-              String(
-                values[key]
-              )
-              .padStart(
-                2,
-                "0"
-              );
+              String(values[key])
+                .padStart(2, "0");
 
           }
         );
@@ -4078,129 +2548,91 @@
       1000
     );
 
-    /* =====================================
-       RESTART
-    ====================================== */
+    /* Restart invitation */
 
-    restartButton
-      .addEventListener(
-        "click",
-        function () {
+    restartButton.addEventListener(
+      "click",
+      function () {
 
-          backgroundAudio.pause();
+        backgroundAudio.pause();
+        backgroundAudio.currentTime = 0;
+        backgroundAudio.muted = false;
 
-          backgroundAudio.currentTime =
-            0;
+        audioMuted = false;
 
-          backgroundAudio.muted =
-            false;
+        audioControl
+          .classList
+          .remove("visible");
 
-          audioMuted =
-            false;
+        audioControl.textContent = "🔊";
 
-          audioWasPlayingBeforeHidden =
-            false;
+        invitationOpened = false;
 
-          audioControl
-            .classList
-            .remove(
-              "visible"
-            );
+        openingScreen.style.display = "block";
 
-          audioControl.textContent =
-            "🔊";
+        openingScreen
+          .classList
+          .remove(
+            "finished",
+            "opening-active"
+          );
 
-          invitationOpened =
-            false;
+        envelopeBox
+          .classList
+          .remove("opening-active");
 
-          openingScreen.style.display =
-            "block";
+        document
+          .body
+          .classList
+          .remove("reveal-couple");
 
-          openingScreen
-            .classList
-            .remove(
-              "finished",
-              "opening-active"
-            );
+        document
+          .body
+          .classList
+          .add("locked");
 
-          envelopeBox
-            .classList
-            .remove(
-              "opening-active"
-            );
+        window.scrollTo({
+          top: 0,
+          behavior: "auto"
+        });
 
-          document
-            .body
-            .classList
-            .remove(
-              "reveal-couple"
-            );
+        complete = false;
+        scratching = false;
+        counter = 0;
 
-          document
-            .body
-            .classList
-            .add(
-              "locked"
-            );
+        canvas
+          .classList
+          .remove("cleared");
 
-          window.scrollTo({
-            top: 0,
-            behavior: "auto"
-          });
+        panel
+          .classList
+          .remove("date-revealed");
 
-          complete =
-            false;
+        statusText.textContent =
+          "Start scratching the gold card";
 
-          scratching =
-            false;
+        shower.innerHTML = "";
 
-          counter =
-            0;
+        setup();
 
-          canvas
-            .classList
-            .remove(
-              "cleared"
-            );
+      }
+    );
 
-          panel
-            .classList
-            .remove(
-              "date-revealed"
-            );
+    window.addEventListener(
+      "load",
+      setup
+    );
 
-          status.textContent =
-            "Start scratching the gold card";
+    window.addEventListener(
+      "resize",
+      function () {
 
-          shower.innerHTML =
-            "";
-
+        if (!complete) {
           setup();
-
         }
-      );
 
-    window
-      .addEventListener(
-        "load",
-        setup
-      );
-
-    window
-      .addEventListener(
-        "resize",
-        function () {
-
-          if (
-            !complete
-          ) {
-
-            setup();
-
-          }
-
-        }
-      );
+      }
+    );
   </script>
 
 </body>
